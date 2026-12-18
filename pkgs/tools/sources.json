@@ -224,13 +224,13 @@
   },
   "opencode": {
     "name": "OpenCode",
-    "version": "1.19.6",
+    "version": "2.6.4",
     "recipe": 1,
     "aliases": [],
     "srcs": {
       "x86_64-linux": {
-        "url": "https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-linux-x64.tar.gz",
-        "hash": "sha256-R3NOCJaLMMwioL/7bZ/u7XatSqdDIToSEiBAOS0JoFc="
+        "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.4/opencode-linux-x64.tar.gz",
+        "hash": "sha256-3yVR8elct/KiWCZDMDaT+vCdDNoWaJ1fn3sf84C90XA="
       }
     },
     "upstream": {
